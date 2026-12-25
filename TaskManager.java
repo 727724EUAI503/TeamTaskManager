@@ -10,6 +10,6 @@ public class TaskManager {
         System.out.println("Task 3: Learn GitHub");
         System.out.println("Task 4: Learn AWS");
         System.out.println("Task 5:Learn React");
-
+        System.out.println("Priority: HIGH");
     }
 }
